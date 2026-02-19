@@ -1,0 +1,1527 @@
+[
+	{
+		"nick_name": "karrigan",
+		"full_name": "Finn Andersen",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "14.04.1990",
+		"major_wins": 1,
+		"mvp": 1,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/7xNUYJWQ2UD1WYEMJfAp2a.png?ixlib=java-2.1.0&w=400&s=11c47c21f9b16abaa29adaca460a575c",
+		"teams": [
+			"FaZe",
+			"MOUZ",
+			"Astralis"
+		]
+	},
+	{
+		"nick_name": "rain",
+		"full_name": "Håvard Nygaard",
+		"region": "EU",
+		"country": "Norway",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "27.08.1994",
+		"major_wins": 1,
+		"mvp": 4,
+		"top20": 3,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/me3Q2ue15YY77MF7dR5Acj.png?ixlib=java-2.1.0&w=400&s=ac072a05cdd8a214df94718b987da5eb",
+		"teams": [
+			"FaZe",
+			"G2",
+			"Kinguin",
+			"LGB"
+		]
+	},
+	{
+		"nick_name": "frozen",
+		"full_name": "David Čerňanský",
+		"region": "EU",
+		"country": "Slovakia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "18.07.2002",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/qnHrMIU5Ud8IYT5j_SlXvN.png?ixlib=java-2.1.0&w=400&s=0d14a7d0ba70339fd6a534b4f6156135",
+		"teams": [
+			"FaZe",
+			"MOUZ"
+		]
+	},
+	{
+		"nick_name": "ropz",
+		"full_name": "Robin Kool",
+		"region": "EU",
+		"country": "Estonia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "22.12.1999",
+		"major_wins": 1,
+		"mvp": 5,
+		"top20": 6,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/z7mlBNbUIhdpFu61k9Z7Ao.png?ixlib=java-2.1.0&w=400&s=4079a3406072a2f6c0afbe74d33aa810",
+		"teams": [
+			"FaZe",
+			"MOUZ"
+		]
+	},
+	{
+		"nick_name": "broky",
+		"full_name": "Helvijs Saukants",
+		"region": "EU",
+		"country": "Latvia",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "14.02.2001",
+		"major_wins": 1,
+		"mvp": 2,
+		"top20": 3,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/s8WJZpMPv0YBCr9l8rXJT4.png?ixlib=java-2.1.0&w=400&s=451b9fa69a6d7bf382a975638f274f24",
+		"teams": [
+			"FaZe"
+		]
+	},
+	
+	{
+		"nick_name": "apEX",
+		"full_name": "Dan Madesclaire",
+		"region": "EU",
+		"country": "France",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "22.02.1993",
+		"major_wins": 2,
+		"mvp": 0,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/Y91mh9-x8Ks9JV-WhO_r91.png?ixlib=java-2.1.0&w=400&s=cc5a5e025a9b787ae55796d83fbd75df",
+		"teams": [
+			"Vitality",
+			"G2",
+			"Envy",
+			"Titan",
+			"LDLC"
+		]
+	},
+	{
+		"nick_name": "ZywOo",
+		"full_name": "Mathieu Herbaut",
+		"region": "EU",
+		"country": "France",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "09.11.2000",
+		"major_wins": 1,
+		"mvp": 18,
+		"top20": 5,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/RoTpFBevmVDbeCBJLSUV8o.png?ixlib=java-2.1.0&w=400&s=6d65cb68c0cbfbfe0f14d16971615c4b",
+		"teams": [
+			"Vitality"
+		]
+	},
+	{
+		"nick_name": "flameZ",
+		"full_name": "Shahar Shushan",
+		"region": "Middle East",
+		"country": "Israel",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "22.06.2003",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/7FqEy5LGzqczVMjhE8ZCBd.png?ixlib=java-2.1.0&w=400&s=64095121b4aa4cbd73057f5ae20e890a",
+		"teams": [
+			"Vitality",
+			"OG"
+		]
+	},
+	{
+		"nick_name": "Spinx",
+		"full_name": "Lotan Giladi",
+		"region": "Middle East",
+		"country": "Israel",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "13.09.2000",
+		"major_wins": 1,
+		"mvp": 0,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/tLkyuJMkGunXQD7-CAKsFE.png?ixlib=java-2.1.0&w=400&s=a605fe434f8a458fa8c1d20e82e49eaf",
+		"teams": [
+			"FaZe",
+			"ENCE"
+		]
+	},
+	{
+		"nick_name": "mezii",
+		"full_name": "William Merriman",
+		"region": "EU",
+		"country": "United Kingdom",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "15.10.1998",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/lWjJ7ajhajKvfnaOzncFrs.png?ixlib=java-2.1.0&w=400&s=eabd773df715bf2c097e95cd20e0a0ac",
+		"teams": [
+			"Vitality",
+			"fnatic",
+			"Cloud9"
+		]
+	},
+
+	{
+		"nick_name": "chopper",
+		"full_name": "Leonid Vishnyakov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "04.02.1997",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/C_r4vsHsKUi0NGoYmPmYQc.png?ixlib=java-2.1.0&w=400&s=d22355d734e94eabb903815a8cd8c0c3",
+		"teams": [
+			"Team Spirit"
+		]
+	},
+	{
+		"nick_name": "sh1ro",
+		"full_name": "Dmitry Sokolov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "15.07.2001",
+		"major_wins": 0,
+		"mvp": 4,
+		"top20": 3,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/Iy1yYR4nr_si4K1aEiVK81.png?ixlib=java-2.1.0&w=400&s=507cff9775aa00dcb562571c23cfc11f",
+		"teams": [
+			"Team Spirit",
+			"Cloud9",
+			"Gambit"
+		]
+	},
+	{
+		"nick_name": "magixx",
+		"full_name": "Boris Vorobiev",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "03.06.2003",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/EGMCkVcF2wELVX4jeCMwVE.png?ixlib=java-2.1.0&w=400&s=838cba67ef1c3771c1e61caa7be6b4a7",
+		"teams": [
+			"Team Spirit"
+		]
+	},
+	{
+		"nick_name": "zont1x",
+		"full_name": "Myroslav Plakhotia",
+		"region": "CIS",
+		"country": "Ukraine",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "20.07.2005",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/bKMO0quI5FbsrrLnCnhdXB.png?ixlib=java-2.1.0&w=400&s=15b362f35afd3b657346b4e6b6636b2e",
+		"teams": [
+			"Team Spirit"
+		]
+	},
+	{
+		"nick_name": "donk",
+		"full_name": "Danil Kryshkovets",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "25.01.2007",
+		"major_wins": 0,
+		"mvp": 2,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/sAqrpGeO7o3rl7yNYfTMdQ.png?ixlib=java-2.1.0&w=400&s=f184d2aa868271276ebd20903b63e122",
+		"teams": [
+			"Team Spirit"
+		]
+	},
+
+	{
+		"nick_name": "Brollan",
+		"full_name": "Ludvig Brolin",
+		"region": "EU",
+		"country": "Sweden",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "17.06.2002",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/9h_bMQsFZtC-e-qGH1hwmt.png?ixlib=java-2.1.0&w=400&s=923a6c171e9d6bb9ce18548ad82c4884",
+		"teams": [
+			"MOUZ",
+			"NiP",
+			"fnatic"
+		]
+	},
+	{
+		"nick_name": "siuhy",
+		"full_name": "Kamil Szkaradek",
+		"region": "EU",
+		"country": "Poland",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "26.08.2002",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/wwCt0EShu83hKfKOQTNvtk.png?ixlib=java-2.1.0&w=400&s=3b17003b910009afa8a023e51db149ff",
+		"teams": [
+			"MOUZ",
+			"GamerLegion"
+		]
+	},
+	{
+		"nick_name": "torzsi",
+		"full_name": "Ádám Torzsás",
+		"region": "Hungary",
+		"country": "EU",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "17.05.2002",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/zMdm616wlRrWM8eiaInKvl.png?ixlib=java-2.1.0&w=400&s=0fdf84de99b2e31f71430e9b021ad314",
+		"teams": [
+			"MOUZ"
+		]
+	},
+	{
+		"nick_name": "Jimpphat",
+		"full_name": "Jimi Salo",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "09.09.2006",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/jcZkE3jMVr6a_il4hyT83a.png?ixlib=java-2.1.0&w=400&s=753ac4d5b6ad2f4809465436fd54896b",
+		"teams": [
+			"MOUZ"
+		]
+	},
+	{
+		"nick_name": "xertioN",
+		"full_name": "Dorian Berman",
+		"region": "Middle East",
+		"country": "Israel",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "22.07.2004",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/J9IwY2GfM7R5ndbYQ8J4wm.png?ixlib=java-2.1.0&w=400&s=6ceb0989d1dc0409728795a55b207440",
+		"teams": [
+			"MOUZ"
+		]
+	},
+
+	{
+		"nick_name": "Aleksib",
+		"full_name": "Aleksi Virolainen",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "30.03.1997",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/4-Np-rU8A5smN0HOkoBF1S.png?ixlib=java-2.1.0&w=400&s=bca40c742d51fe5f79420fee71ecab34",
+		"teams": [
+			"NaVi",
+			"NiP",
+			"G2",
+			"OG",
+			"ENCE",
+			"HAVU"
+		]
+	},
+	{
+		"nick_name": "iM",
+		"full_name": "Mihai Ivan",
+		"region": "EU",
+		"country": "Romania",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "29.07.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/E5f7dxodOI8wWBNoTLyWJu.png?ixlib=java-2.1.0&w=400&s=fa2d65c52f79e286d1e92c4ee6110b74",
+		"teams": [
+			"NaVi",
+			"GamerLegion"
+		]
+	},
+	{
+		"nick_name": "b1t",
+		"full_name": "Valeriy Vakhovskiy",
+		"region": "CIS",
+		"country": "Ukraine",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "05.01.2003",
+		"major_wins": 1,
+		"mvp": 0,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/b29J2ESjLLqO1XxMSOjRR9.png?ixlib=java-2.1.0&w=400&s=247d23aa96632ab1fa5c77b5c7d1a62a",
+		"teams": [
+			"NaVi"
+		]
+	},
+	{
+		"nick_name": "jL",
+		"full_name": "Justinas Lekavicius",
+		"region": "EU",
+		"country": "Lithuania",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "29.09.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/SkSJ7ErL-8eNeIxlUaHOjp.png?ixlib=java-2.1.0&w=400&s=9a2022dfa6f154b51bd8b7f63d52ff72",
+		"teams": [
+			"NaVi",
+			"Apeks"
+		]
+	},
+	{
+		"nick_name": "w0nderful",
+		"full_name": "Ihor Zhdanov",
+		"region": "CIS",
+		"country": "Ukraine",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "14.12.2004",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/5rF2y0CYgGthv6O3qyfQlK.png?ixlib=java-2.1.0&w=400&s=aac1842164cf6f247fdabfb18a57009e",
+		"teams": [
+			"NaVi",
+			"Sprout",
+			"Team Spirit"
+		]
+	},
+
+	{
+		"nick_name": "NiKo",
+		"full_name": "Nikola Kovač",
+		"region": "EU",
+		"country": "Bosnia and Herzegovina",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "16.02.1997",
+		"major_wins": 0,
+		"mvp": 8,
+		"top20": 8,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/eefPmsiMIo4dAiiPUmZE6-.png?ixlib=java-2.1.0&w=400&s=8d9765f9d2c40c13d7bd6c96c45a2849",
+		"teams": [
+			"G2",
+			"FaZe",
+			"MOUZ"
+		]
+	},
+	{
+		"nick_name": "huNter-",
+		"full_name": "Nemanja Kovač",
+		"region": "EU",
+		"country": "Bosnia and Herzegovina",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "03.01.1996",
+		"major_wins": 0,
+		"mvp": 2,
+		"top20": 4,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/3dH0n73hE5olzCgXPetK_H.png?ixlib=java-2.1.0&w=400&s=77f0dc3e6ca0595afbf0db6c9f7ae0de",
+		"teams": [
+			"G2",
+			"CR4ZY",
+			"Valiance"
+		]
+	},
+	{
+		"nick_name": "nexa",
+		"full_name": "Nemanja Isaković",
+		"region": "EU",
+		"country": "Serbia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "25.04.1997",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/2lVBxT-qpZV0Qbdf-5Vo0S.png?ixlib=java-2.1.0&w=400&s=d145d9489e31efdbe5a9e3dd10ac662c",
+		"teams": [
+			"G2",
+			"OG",
+			"CR4ZY",
+			"Valiance",
+			"Renegades"
+		]
+	},
+	{
+		"nick_name": "HooXi",
+		"full_name": "Rasmus Nielsen",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "21.05.1995",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/oaDMbSKLWf0TMu0qIQ4_xj.png?ixlib=java-2.1.0&w=400&s=a19191dc16c63d503d88af65a652d2b0",
+		"teams": [
+			"G2",
+			"Copenhagen Flames"
+		]
+	},
+	{
+		"nick_name": "m0NESY",
+		"full_name": "Ilya Osipov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "01.05.2005",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/F8-kMfRKbV5UDnMo4elY5J.png?ixlib=java-2.1.0&w=400&s=8b740a6d3e55871a8d773b298b486e8c",
+		"teams": [
+			"G2"
+		]
+	},
+
+	{
+		"nick_name": "mir",
+		"full_name": "Nikolay Bityukov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "10.01.1996",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/rMvyDyeKZU285MivuL2Z2H.png?ixlib=java-2.1.0&w=400&s=b09c5f5316dedd957a89030b56360391",
+		"teams": [
+			"Virtus.pro",
+			"Team Spirit",
+			"Gambit"
+		]
+	},
+	{
+		"nick_name": "FL1T",
+		"full_name": "Evgenii Lebedev",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "21.12.2000",
+		"major_wins": 1,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/f_Ec_Ls7NgW3ZKOIWZsd8P.png?ixlib=java-2.1.0&w=400&s=2bf772ed6854e31e0fe461224f6d662a",
+		"teams": [
+			"Virtus.pro",
+			"Outsiders",
+			"FORZE"
+		]
+	},
+	{
+		"nick_name": "Jame",
+		"full_name": "Dzhami Ali",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"IGL",
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "23.08.1998",
+		"major_wins": 1,
+		"mvp": 3,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/wLXVY9VOwVDik_YHmb7ZdB.png?ixlib=java-2.1.0&w=400&s=20fa7012a10144b695ecc4c80b6378e0",
+		"teams": [
+			"Virtus.pro",
+			"Outsiders",
+			"AVANGAR"
+		]
+	},
+	{
+		"nick_name": "n0rb3r7",
+		"full_name": "David Danielyan",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "11.03.2001",
+		"major_wins": 1,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/Z06N96cQNYsoPOWAghNF99.png?ixlib=java-2.1.0&w=400&s=381737c18429d3e676b2ebfe43db2926",
+		"teams": [
+			"Virtus.pro",
+			"Outsiders"
+		]
+	},
+	{
+		"nick_name": "fame",
+		"full_name": "Petr Bolyshev",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "03.03.2003",
+		"major_wins": 1,
+		"mvp": 1,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/iDYivn7rZc3HXoDpAgTCV5.png?ixlib=java-2.1.0&w=400&s=ee48d812ef9d40d49baecea8099de41f",
+		"teams": [
+			"Virtus.pro",
+			"Outsiders"
+		]
+	},
+
+	{
+		"nick_name": "Snappi",
+		"full_name": "Marco Pfeiffer",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "09.06.1990",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/W2gU3s-eXtFtuerkWWa3u0.png?ixlib=java-2.1.0&w=400&s=6c4b7f112e935776282b5a559e2422c9",
+		"teams": [
+			"Falcons",
+			"ENCE",
+			"Heroic",
+			"OpTic",
+			"CPH Wolves"
+		]
+	},
+	{
+		"nick_name": "s1mple",
+		"full_name": "Oleksandr Kostyliev",
+		"region": "CIS",
+		"country": "Ukraine",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "02.10.1997",
+		"major_wins": 1,
+		"mvp": 21,
+		"top20": 8,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/4NNsZrSGWLr9mZNt0Pe3KS.png?ixlib=java-2.1.0&w=400&s=4484cc99087121a6f9877d3742717444",
+		"teams": [
+			"Falcons",
+			"NaVi",
+			"Liquid",
+			"HellRaisers",
+			"FlipSid3"
+		]
+	},
+	{
+		"nick_name": "Magisk",
+		"full_name": "Emil Reif",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "05.03.1998",
+		"major_wins": 4,
+		"mvp": 2,
+		"top20": 5,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/UnII-VCY1qTYpNd6tJyb3f.png?ixlib=java-2.1.0&w=400&s=ee95ccade370410687d04f545ec8ac7f",
+		"teams": [
+			"Falcons",
+			"Vitality",
+			"Astralis",
+			"OpTic",
+			"North",
+			"Team Dignitas"
+		]
+	},
+	{
+		"nick_name": "Maden",
+		"full_name": "Pavle Bošković",
+		"region": "EU",
+		"country": "Montenegro",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "12.11.1998",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/BCLXN6FbCoVnZRHyXZE73n.png?ixlib=java-2.1.0&w=400&s=d72fc96395ef1b59d5ffb34c64a7eea9",
+		"teams": [
+			"Falcons",
+			"ENCE",
+			"GODSENT"
+		]
+	},
+	{
+		"nick_name": "SunPayus",
+		"full_name": "Álvaro García",
+		"region": "EU",
+		"country": "Spain",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "19.11.1998",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 1,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/iIR57HbXdurJdEqNk-rcX5.png?ixlib=java-2.1.0&w=400&s=01f765288316a155b1903d37a51219d3",
+		"teams": [
+			"Falcons",
+			"ENCE",
+			"Movistar Riders"
+		]
+	},
+
+	{
+		"nick_name": "HObbit",
+		"full_name": "Abay Khassenov",
+		"region": "CIS",
+		"country": "Kazakhstan",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "18.05.1994",
+		"major_wins": 1,
+		"mvp": 3,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/2jE5A-l0do2wjwhVJDDb0F.png?ixlib=java-2.1.0&w=400&s=66e9d4159a7d9e35d49108150e497d31",
+		"teams": [
+			"Cloud9",
+			"Gambit",
+			"HellRaisers"
+		]
+	},
+	{
+		"nick_name": "electroNic",
+		"full_name": "Denis Sharipov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "02.09.1998",
+		"major_wins": 1,
+		"mvp": 1,
+		"top20": 4,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/fNKImpXX7VcKPvozqdJcOX.png?ixlib=java-2.1.0&w=400&s=cf6cf6644f9f5eddf73c1cc28938ac23",
+		"teams": [
+			"Cloud9",
+			"NaVi",
+			"FlipSid3"
+		]
+	},
+	{
+		"nick_name": "Boombl4",
+		"full_name": "Kirill Mikhailov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "20.12.1998",
+		"major_wins": 1,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/nLznSqEFtdbZdE6KGQtEAt.png?ixlib=java-2.1.0&w=400&s=d8ffd0bf5c43a75ad73ee902564f32a0",
+		"teams": [
+			"Cloud9",
+			"NaVi"
+		]
+	},
+	{
+		"nick_name": "Ax1Le",
+		"full_name": "Sergey Rykhtorov",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "29.04.2002",
+		"major_wins": 0,
+		"mvp": 3,
+		"top20": 2,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/AbgfNu8D9smk7eEDvbU5ZG.png?ixlib=java-2.1.0&w=400&s=5ddf866fd7d54e0c1b1ba412e3e37283",
+		"teams": [
+			"Cloud9",
+			"Gambit"
+		]
+	},
+	{
+		"nick_name": "Perfecto",
+		"full_name": "Ilya Zalutskiy",
+		"region": "CIS",
+		"country": "Russia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "24.11.1999",
+		"major_wins": 1,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/-tjIAYj3BUN_bMQ1tSvdWp.png?ixlib=java-2.1.0&w=400&s=cae48ba9a177c723e534a13328d9899e",
+		"teams": [
+			"Cloud9",
+			"NaVi"
+		]
+	},
+
+	{
+		"nick_name": "gla1ve",
+		"full_name": "Lukas Rossander",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "07.06.1995",
+		"major_wins": 4,
+		"mvp": 1,
+		"top20": 1,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/OM3fd68sOz6Z9JoLxbQcXA.png?ixlib=java-2.1.0&w=400&s=b72aa86b092aa2eabae803c551fc2169",
+		"teams": [
+			"ENCE",
+			"Astralis",
+			"Heroic",
+			"CPH Wolves"
+		]
+	},
+	{
+		"nick_name": "Goofy",
+		"full_name": "Krzysztof Górski",
+		"region": "EU",
+		"country": "Poland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "29.08.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/de5FNVSahqSBuARYVhvNXQ.png?ixlib=java-2.1.0&w=400&s=17e81c20aaf2ebebbc9b92ba51fb6477",
+		"teams": [
+			"ENCE",
+			"9INE"
+		]
+	},
+	{
+		"nick_name": "dycha",
+		"full_name": "Paweł Dycha",
+		"region": "EU",
+		"country": "Poland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "11.08.1997",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/RD903P5-dZGvhbA_3Ivn_n.png?ixlib=java-2.1.0&w=400&s=5c402539d87087eef3e14887d16a0657",
+		"teams": [
+			"ENCE",
+			"Sprout"
+		]
+	},
+	{
+		"nick_name": "hades",
+		"full_name": "Olek Miskiewicz",
+		"region": "EU",
+		"country": "Poland",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "01.01.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/kfcTSd7sTMnxkFS3zX0T2Q.png?ixlib=java-2.1.0&w=400&s=3b6ac9d6f4667d3b77bba6ac6e6a5188",
+		"teams": [
+			"ENCE",
+			"9INE"
+		]
+	},
+	{
+		"nick_name": "Kylar",
+		"full_name": "Kacper Walukiewicz",
+		"region": "EU",
+		"country": "Poland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "22.09.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/BL-p7xkeQ1XkMoAefgmicF.png?ixlib=java-2.1.0&w=400&s=3f0bc53bb436ea296f930f1e16235c88",
+		"teams": [
+			"ENCE",
+			"9INE"
+		]
+	},
+
+	{
+		"nick_name": "STYKO",
+		"full_name": "Martin Styk",
+		"region": "EU",
+		"country": "Slovakia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "23.02.1996",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/vqiNeXk4Gn4YthXjP9d7v3.png?ixlib=java-2.1.0&w=400&s=b669d760823b706def01509362cb4acf",
+		"teams": [
+			"Apeks",
+			"GODSENT",
+			"MOUZ",
+			"Cloud9",
+			"HellRaisers"
+		]
+	},
+	{
+		"nick_name": "jkaem",
+		"full_name": "Joakim Myrbostad",
+		"region": "EU",
+		"country": "Norway",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "27.02.1994",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/H-fyC7vRW7uRGrI6sqCM35.png?ixlib=java-2.1.0&w=400&s=c395fd614b74499d67c9bde422e845ca",
+		"teams": [
+			"Apeks",
+			"100 Thieves",
+			"Renegades",
+			"Team Dignitas",
+			"FaZe",
+			"G2",
+			"CPH Wolves",
+			"LGB"
+		]
+	},
+	{
+		"nick_name": "nawwk",
+		"full_name": "Tim Jonasson",
+		"region": "EU",
+		"country": "Sweden",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "30.10.1997",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/QgKkyUCEaGMEy23VMjeLcd.png?ixlib=java-2.1.0&w=400&s=f8bcb3908c2a4154af9444964974169e",
+		"teams": [
+			"Apeks",
+			"NiP",
+			"GamerLegion"
+		]
+	},
+	{
+		"nick_name": "sense",
+		"full_name": "Ådne Fredriksen",
+		"region": "EU",
+		"country": "Norway",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "30.09.2003",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/K1kMh91hRJEpnccY7Yauzy.png?ixlib=java-2.1.0&w=400&s=c40eb4dc534efe9310057dc68043cef7",
+		"teams": [
+			"Apeks"
+		]
+	},
+	{
+		"nick_name": "CacaNito",
+		"full_name": "Aleksandar Kjulukoski",
+		"region": "EU",
+		"country": "North Macedonia",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "09.11.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/N8An3OYR1xXJJa-svaYS0h.png?ixlib=java-2.1.0&w=400&s=0550a299804ae91a3161390bbae676aa",
+		"teams": [
+			"Apeks"
+		]
+	},
+
+	{
+		"nick_name": "NertZ",
+		"full_name": "Guy Iluz",
+		"region": "Middle East",
+		"country": "Israel",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "12.07.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 1,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/u5IUgxOOFTsxqv113vbI2h.png?ixlib=java-2.1.0&w=400&s=764ca6e6ad6d2ed7fd4e1c04e5c3f238",
+		"teams": [
+			"Heroic",
+			"ENCE"
+		]
+	},
+	{
+		"nick_name": "TeSeS",
+		"full_name": "René Madsen",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "12.12.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/cSSOyPv83Q_lowTdBaBv69.png?ixlib=java-2.1.0&w=400&s=5cc872e35085ed116b47e24c869794be",
+		"teams": [
+			"Heroic",
+			"Copenhagen Flames",
+			"OpTic"
+		]
+	},
+	{
+		"nick_name": "nicoodoz",
+		"full_name": "Nico Tamjidi",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "02.08.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/YfcrWPKdSeqOFp-d9AaJEQ.png?ixlib=java-2.1.0&w=400&s=d2870b410654a084bf52c8918ed6c5d1",
+		"teams": [
+			"Heroic",
+			"Preasy",
+			"fnatic",
+			"Copenhagen Flames"
+		]
+	},
+	{
+		"nick_name": "sjuush",
+		"full_name": "Rasmus Beck",
+		"region": "EU",
+		"country": "Denmark",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "03.01.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/xJqNuiHzP5ECyTQxw5dXWp.png?ixlib=java-2.1.0&w=400&s=f11c493c0bbc19eda8c6022d27bd69f5",
+		"teams": [
+			"Heroic"
+		]
+	},
+	{
+		"nick_name": "kyxsan",
+		"full_name": "Damjan Stoilkovski",
+		"region": "EU",
+		"country": "North Macedonia",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "26.05.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/NZLsV3zHDQ_q1dLa3ClRkt.png?ixlib=java-2.1.0&w=400&s=499fcfb51a765e525ad18ab66a03800d",
+		"teams": [
+			"Heroic",
+			"Apeks"
+		]
+	},
+
+	{
+		"nick_name": "MAJ3R",
+		"full_name": "Engin Küpeli",
+		"region": "Middle East",
+		"country": "Turkey",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "25.01.1991",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/zOAdjEtG2pOgo_mVt2Cz1S.png?ixlib=java-2.1.0&w=400&s=b03b4d73ea6b39a086d22def52c99f66",
+		"teams": [
+			"Eternal Fire"
+		]
+	},
+	{
+		"nick_name": "XANTARES",
+		"full_name": "Ismailcan Dörtkardeş",
+		"region": "Middle East",
+		"country": "Turkey",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "07.08.1995",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/NgqZ-boJEj0_RabFjuZMWq.png?ixlib=java-2.1.0&w=400&s=26743cffda6f90d6790448781056bae5",
+		"teams": [
+			"Eternal Fire",
+			"BIG"
+		]
+	},
+	{
+		"nick_name": "woxic",
+		"full_name": "Özgür Eker",
+		"region": "Middle East",
+		"country": "Turkey",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "02.09.1998",
+		"major_wins": 0,
+		"mvp": 1,
+		"top20": 1,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/5mxUGSqJ01_6EwTW59QOp7.png?ixlib=java-2.1.0&w=400&s=cb87f7115d3f3f5f4a036cacf5ea9837",
+		"teams": [
+			"Eternal Fire",
+			"Cloud9",
+			"MOUZ",
+			"HellRaisers"
+		]
+	},
+	{
+		"nick_name": "Calyx",
+		"full_name": "Buğra Arkın",
+		"region": "Middle East",
+		"country": "Turkey",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "27.07.1998",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/sKMU1xElHZntchFsiCS2zZ.png?ixlib=java-2.1.0&w=400&s=eea274d29bc807e96f90b39e5495e8a7",
+		"teams": [
+			"Eternal Fire"
+		]
+	},
+	{
+		"nick_name": "Wicadia",
+		"full_name": "Ali Haydar Yalçın",
+		"region": "Middle East",
+		"country": "Turkey",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "04.03.2003",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/AwSedTgGS6SbaILuU_bTUj.png?ixlib=java-2.1.0&w=400&s=6630b1e72b1067508a1129f213648183",
+		"teams": [
+			"Eternal Fire"
+		]
+	},
+
+	{
+		"nick_name": "EliGe",
+		"full_name": "Jonathan Jablonowski",
+		"region": "NA",
+		"country": "USA",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "16.07.1997",
+		"major_wins": 0,
+		"mvp": 4,
+		"top20": 5,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/Iba6Szy_G9atMUElBWwNey.png?ixlib=java-2.1.0&w=400&s=8c389c708aa9d23f5afa24db0613111c",
+		"teams": [
+			"Complexity",
+			"Liquid"
+		]
+	},
+	{
+		"nick_name": "JT",
+		"full_name": "Johnny Theodosiou",
+		"region": "Africa",
+		"country": "South Africa",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "09.04.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/Vu4hGRnLdZ4wH6pIGnKeJU.png?ixlib=java-2.1.0&w=400&s=ca0ce7c05f4ceafe92d983b1049e38b1",
+		"teams": [
+			"Complexity",
+			"Cloud9"
+		]
+	},
+	{
+		"nick_name": "floppy",
+		"full_name": "Ricky Kemery",
+		"region": "NA",
+		"country": "USA",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "31.12.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/VKFlZiSR6INFsY08K7RVqH.png?ixlib=java-2.1.0&w=400&s=baaab85f806f09cf63c9a7b525f7264a",
+		"teams": [
+			"Complexity",
+			"Cloud9"
+		]
+	},
+	{
+		"nick_name": "hallzerk",
+		"full_name": "Håkon Fjærli",
+		"region": "EU",
+		"country": "Norway",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "14.07.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/3SdibZ_oqucJUBCConvz-i.png?ixlib=java-2.1.0&w=400&s=5422f7ad3bc727f4bfe598b74938ecc0",
+		"teams": [
+			"Complexity",
+			"Team Dignitas"
+		]
+	},
+	{
+		"nick_name": "grim",
+		"full_name": "Michael Wince",
+		"region": "NA",
+		"country": "USA",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "22.11.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/A2o6WpEnqH_48Bl7207VGL.png?ixlib=java-2.1.0&w=400&s=a19e556d8483d5e262d80278465c9441",
+		"teams": [
+			"Complexity",
+			"Liquid"
+		]
+	},
+
+	{
+		"nick_name": "allu",
+		"full_name": "Aleksi Jalli",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"IGL",
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "20.05.1992",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 1,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/KNvhI3V8fNzC4wp3TOK1cH.png?ixlib=java-2.1.0&w=400&s=2462a4ff7b859b92da8b451c6680533a",
+		"teams": [
+			"JANO",
+			"ENCE",
+			"OpTic",
+			"FAZE",
+			"NiP",
+			"MOUZ"
+		]
+	},
+
+
+
+	{
+		"nick_name": "Myyrmäen Kapteeni",
+		"full_name": "Aaro Kiviluoto",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "18.07.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://i.gyazo.com/c0b996dfc8322c829f1a8f21ec0227d5.png",
+		"teams": [
+			"Huberin Huilu"
+		]
+	},
+	{
+		"nick_name": "Sopen",
+		"full_name": "Simo Sopenlehto",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"IGL"
+		],
+		"is_active": true,
+		"age": "10.03.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://gyazo.com/da3200563abfb86cbb28a85f3cf542ea",
+		"teams": [
+			"Huberin Huilu",
+			"Haavi",
+			"VäKeVä",
+			"RaparTurska"
+		]
+	},
+	{
+		"nick_name": "th-",
+		"full_name": "Tatu Hänninen",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "04.10.2000",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://i.gyazo.com/00e21cf362bb0587ecb5320e0159e9f1.png",
+		"teams": [
+			"Huberin Huilu",
+			"Haavi",
+			"VäKeVä",
+			"RaparTurska"
+		]
+	},
+	{
+		"nick_name": "Paahtonautti",
+		"full_name": "Jussi Siitonen",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "01.08.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://gyazo.com/1f2577de772ea2af834f49b4c451d270",
+		"teams": [
+			"VäKeVä",
+			"RaparTurska"
+		]
+	},
+	{
+		"nick_name": "sälli",
+		"full_name": "Julius Kuula",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"Rifler"
+		],
+		"is_active": true,
+		"age": "01.07.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://gyazo.com/d695e7cffef1897456bd9ad22ce08d56",
+		"teams": [
+			"VäKeVä",
+			"RaparTurska"
+		]
+	},
+	{
+		"nick_name": "Turska",
+		"full_name": "Niko Hämäläinen",
+		"region": "EU",
+		"country": "Finland",
+		"role": [
+			"AWPer"
+		],
+		"is_active": true,
+		"age": "01.04.1999",
+		"major_wins": 0,
+		"mvp": 0,
+		"top20": 0,
+		"img": "https://gyazo.com/4bf35890676467274ce6c6755be332b2",
+		"teams": [
+			"VäKeVä",
+			"RaparTurska"
+		]
+	}
+]

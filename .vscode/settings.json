@@ -1,0 +1,6 @@
+{
+    "files.watcherExclude": {
+        "**/target": true
+    },
+    "cmake.sourceDirectory": "C:/Users/simos/OneDrive/Documents/vscprojects/testi/website/skindle/linux"
+}

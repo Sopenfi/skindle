@@ -1,0 +1,40 @@
+[
+	{
+		"nick_name": "Dycha",
+		"full_name": "Paweł Dycha",
+		"country": "Poland",
+		"region": "EU",
+		"is_active": true,
+		"age": "11.08.1997",
+		"major_wins": 0,
+		"mvp": 0,
+		"role": [
+			"IGL"
+		],
+		"top20": 0,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/RD903P5-dZGvhbA_3Ivn_n.png?ixlib=java-2.1.0&w=400&s=5c402539d87087eef3e14887d16a0657",
+		"teams": [
+			"ENCE",
+			"FaZe"
+		]
+	},
+	{
+		"nick_name": "ropz",
+		"full_name": "Robin Kool",
+		"country": "Estonia",
+		"region": "EU",
+		"is_active": true,
+		"age": "22.12.1999",
+		"major_wins": 1,
+		"mvp": 5,
+		"role": [
+			"Rifler"
+		],
+		"top20": 6,
+		"img": "https://img-cdn.hltv.org/playerbodyshot/z7mlBNbUIhdpFu61k9Z7Ao.png?ixlib=java-2.1.0&w=400&s=4079a3406072a2f6c0afbe74d33aa810",
+		"teams": [
+			"FaZe",
+			"MOUZ"
+		]
+	}
+]
