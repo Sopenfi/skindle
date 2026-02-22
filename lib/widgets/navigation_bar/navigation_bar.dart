@@ -30,6 +30,7 @@ class NavigationBaari extends StatelessWidget {
   }
 }
 
+// ignore: unused_element
 class _NavBarItem extends StatelessWidget {
   final String title;
   const _NavBarItem(this.title);

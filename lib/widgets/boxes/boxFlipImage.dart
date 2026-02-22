@@ -92,10 +92,10 @@ class BoxFlipImage extends StatelessWidget {
                   'assets/orangeback.png',
                   fit: BoxFit.cover,
                 ),
-                // Network image on top
+
                 Image.network(
                   data,
-                  fit: BoxFit.cover, // Covers the area without distortion
+                  fit: BoxFit.cover,
                 ),
               ],
             ),

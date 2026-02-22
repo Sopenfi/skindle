@@ -72,12 +72,7 @@ flutter:
     - assets/logo.png
     - assets/CSBACKGROUND.jpg
     - assets/players.json
-    - assets/jusa.png
-    - assets/jugi.png
-    - assets/turska.png
-    - assets/simo.png
-    - assets/tatu.png
-    - assets/aaro.png
+    - assets/playersSpring2026.json
     - assets/skin.png
     - assets/player.png
     - assets/cardback.png

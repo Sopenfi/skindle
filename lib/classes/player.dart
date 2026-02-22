@@ -52,16 +52,12 @@ class Player {
 }
 
 int calculateAge(String dateOfBirth) {
-  // Parse the date of birth string into a DateTime object
   DateTime dob = DateFormat('dd.MM.yyyy').parse(dateOfBirth);
 
-  // Get the current date
   DateTime now = DateTime.now();
 
-  // Calculate the difference in years
   int age = now.year - dob.year;
 
-  // Check if the birthday has occurred this year
   if (now.month < dob.month || (now.month == dob.month && now.day < dob.day)) {
     age--;
   }
