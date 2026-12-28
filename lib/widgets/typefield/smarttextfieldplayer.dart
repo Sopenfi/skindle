@@ -1,7 +1,5 @@
 // ignore_for_file: prefer_const_literals_to_create_immutables, prefer_const_constructors
 
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -84,39 +82,8 @@ class _SmartFieldPlayerExampleState extends State<SmartFieldPlayer> {
             });
           },
 
-          optionsViewBuilder: (context, onSelected, options) => Align(
-              alignment: Alignment.topLeft,
-              child: Material(
-                shape: const RoundedRectangleBorder(
-                  borderRadius: BorderRadius.vertical(
-                      bottom: Radius.circular(10), top: Radius.circular(10)),
-                ),
-                child: SizedBox(
-                  height: min(
-                      options.length * 53.0, 6.0 * 52.0), // fix to scale with
-
-                  width: 300,
-                  child: ListView.builder(
-                    padding: EdgeInsets.zero,
-                    itemCount: options.length,
-                    shrinkWrap: false,
-                    itemBuilder: (BuildContext context, int index) {
-                      final String option = options.elementAt(index);
-                      return InkWell(
-                        onTap: () => onSelected(option),
-                        child: Padding(
-                          padding: const EdgeInsets.all(16.0),
-                          child: Text(option,
-                              style: TextStyle(
-                                fontFamily: 'Noto',
-                                fontWeight: FontWeight.bold,
-                              )),
-                        ),
-                      );
-                    },
-                  ),
-                ),
-              )),
+          optionsViewBuilder: (context, onSelected, options) =>
+              _OptionsList(options: options, onSelected: onSelected),
           fieldViewBuilder: (BuildContext context,
               TextEditingController textEditingController,
               FocusNode focusNode,
@@ -180,5 +147,79 @@ class _SmartFieldPlayerExampleState extends State<SmartFieldPlayer> {
         ),
       ),
     );
+  }
+}
+
+/// The suggestions under the text field. It owns its scroll controller, so the
+/// scrollbar and the list are always connected to each other.
+class _OptionsList extends StatefulWidget {
+  final Iterable<String> options;
+  final ValueChanged<String> onSelected;
+
+  const _OptionsList({required this.options, required this.onSelected});
+
+  @override
+  State<_OptionsList> createState() => _OptionsListState();
+}
+
+class _OptionsListState extends State<_OptionsList> {
+  final ScrollController _scrollController = ScrollController();
+
+  @override
+  void dispose() {
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Align(
+        alignment: Alignment.topLeft,
+        child: Material(
+          color: c2,
+          shape: const RoundedRectangleBorder(
+            borderRadius: BorderRadius.vertical(
+                bottom: Radius.circular(10), top: Radius.circular(10)),
+          ),
+          child: ConstrainedBox(
+            // As tall as its rows, and scrolls past the maximum height
+            constraints: const BoxConstraints(
+                minWidth: 300, maxWidth: 300, maxHeight: 312),
+            child: RawScrollbar(
+              controller: _scrollController,
+              thumbVisibility: true,
+              thumbColor: c1,
+              interactive: true,
+              thickness: 10,
+              radius: const Radius.circular(5),
+              // Hide the default grey scrollbar shown on desktop and web
+              child: ScrollConfiguration(
+                behavior:
+                    ScrollConfiguration.of(context).copyWith(scrollbars: false),
+                child: ListView.builder(
+                  controller: _scrollController,
+                  padding: EdgeInsets.zero,
+                  itemCount: widget.options.length,
+                  shrinkWrap: true,
+                  itemBuilder: (BuildContext context, int index) {
+                    final String option = widget.options.elementAt(index);
+                    return InkWell(
+                      onTap: () => widget.onSelected(option),
+                      child: Padding(
+                        padding: const EdgeInsets.all(13.0),
+                        child: Text(option,
+                            style: TextStyle(
+                              color: c1,
+                              fontFamily: 'Noto',
+                              fontWeight: FontWeight.bold,
+                            )),
+                      ),
+                    );
+                  },
+                ),
+              ),
+            ),
+          ),
+        ));
   }
 }

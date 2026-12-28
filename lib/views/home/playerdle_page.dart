@@ -52,7 +52,7 @@ int randomNumber(String gameMode) {
   }
 
   final random = Random(randomSeed);
-  int randomValue = random.nextInt(223); // 0 to 222
+  int randomValue = random.nextInt(players.length);
   print("Random number for $gameMode mode: $randomValue");
   paivanNumero = randomValue;
   print("in randomnumebr paivanNumero = ");
@@ -60,7 +60,7 @@ int randomNumber(String gameMode) {
 }
 
 int generateSeedOnRefresh() {
-  var intValue = Random().nextInt(223);
+  var intValue = Random().nextInt(0x7fffffff);
   return intValue;
 }
 

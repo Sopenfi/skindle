@@ -105,8 +105,6 @@ Future<void> callApi() async {
     }
 
     all = itemsList;
-    final random = Random();
-    int next(int min, int max) => min + random.nextInt(max - min);
     var numberOfSkins = all.length;
     //arvattava.add(itemsList[paivanNumero]); // UNCOMMENT FOR GAME
     arvattava.add(itemsList[paivanNumero]); // COMMENT FOR GAME
