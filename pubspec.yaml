@@ -72,7 +72,6 @@ flutter:
     - assets/logo.png
     - assets/CSBACKGROUND.jpg
     - assets/players.json
-    - assets/playersSpring2026.json
     - assets/skin.png
     - assets/player.png
     - assets/cardback.png

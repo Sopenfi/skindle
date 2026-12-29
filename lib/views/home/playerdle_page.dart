@@ -130,8 +130,7 @@ class _PlayerdlePageState extends State<PlayerdlePage> {
   }
 
   Future<void> readJson() async {
-    final String response =
-        await rootBundle.loadString('assets/playersSpring2026.json');
+    final String response = await rootBundle.loadString('assets/players.json');
     List<dynamic> jsonList = await json.decode(response);
     setState(() {
       print("taalla");
